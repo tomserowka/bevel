@@ -58,6 +58,7 @@ Sound and feel:
 - **Microphone mute** as a corner action, for calls.
 - **Screenshot** as a corner action: pick an area with the system's own picker and it's on the clipboard, ready to paste. Asks once for Screen Recording.
 - **Privacy curtain** as a corner action: every screen blurs at once, for when someone walks by. Any key, a click or the corner again lifts it.
+- **Hide the menu bar** from a corner or Bevel's menu: switches macOS's own "Automatically hide and show the menu bar" on or off. Asks once to control System Events. On a screen with a notch only the menu items disappear: macOS still keeps windows and full-screen apps below the notch.
 - **Keep awake** as a corner action: the Mac and its screen stay awake until you double-tap again, pause or quit Bevel. A dot on the menu bar icon shows it's on.
 - **Seek** as an edge action: slide to skip back or forward in Spotify or Music while they play, even behind other apps, or else in the front app's player.
 - **Keyboard backlight** as an edge action.
@@ -106,7 +107,7 @@ Requires macOS 13 or later. Universal: Apple Silicon and Intel.
 | Permission | Why | Without it |
 | --- | --- | --- |
 | Accessibility | Keep the pointer still, hold tap-to-click clicks in corners, move windows, the drawing shortcut | Edges still work; the pointer is warped back instead, windows can't move, the drawing shortcut does nothing |
-| Automation (System Events) | The Dark mode corner | Asked the first time you use it |
+| Automation (System Events) | The Dark mode and menu bar corners, and Hide Menu Bar in Bevel's menu | Asked the first time you use it |
 | Automation (Spotify) | Volume slides while Spotify plays | Asked the first time; without it the slide changes the Mac's volume |
 
 Bevel has no network code, collects nothing and stores only its settings (in `~/Library/Preferences/io.github.tomserowka.bevel.plist`).
